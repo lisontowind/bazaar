@@ -1,6 +1,62 @@
 {
   "repos": [
     {
+      "created": "2026-11-14T15:24:06Z",
+      "installSize": 1159493,
+      "openIssues": 0,
+      "package": {
+        "author": "XinJZhou",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "Review highlights by heading, annotate continuously, combine filters and preview batch style changes.",
+          "zh-CN": "按章节回顾文档标注，支持连续划选、组合筛选与批量改样式，点击卡片跳转原文。"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "Annotation Outline",
+          "zh-CN": "标注大纲"
+        },
+        "frontends": [
+          "desktop",
+          "browser-desktop",
+          "desktop-window",
+          "mobile",
+          "browser-mobile"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "标注",
+          "高亮",
+          "大纲",
+          "连续标注",
+          "阅读",
+          "批量样式",
+          "highlight",
+          "outline",
+          "annotation",
+          "reading"
+        ],
+        "minAppVersion": "3.2.0",
+        "name": "sy-annotation",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.en.md",
+          "zh-CN": "README.md"
+        },
+        "url": "https://github.com/XinJZhou/sy-annotation",
+        "version": "0.4.6"
+      },
+      "packageZipAssetId": 869944927,
+      "packageZipSha256": "ba28e5ffa49f99878ad16ac141d3e5809fe639e1fe78129385b3644672852424",
+      "repoRef": "0.4.6",
+      "size": 443617,
+      "stars": 0,
+      "updated": "2026-12-12T12:04:30Z",
+      "url": "XinJZhou/sy-annotation@ba28e5f"
+    },
+    {
       "created": "2026-07-22T12:07:03Z",
       "installSize": 366930,
       "openIssues": 0,
@@ -6434,62 +6490,6 @@
       "stars": 4,
       "updated": "2026-11-29T12:18:04Z",
       "url": "LunaNorth/siyuan-deco@e61bcfd"
-    },
-    {
-      "created": "2026-11-14T15:24:06Z",
-      "installSize": 1159535,
-      "openIssues": 0,
-      "package": {
-        "author": "Lisontowind",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "Review highlights by heading, annotate continuously, combine filters and preview batch style changes.",
-          "zh-CN": "按章节回顾文档标注，支持连续划选、组合筛选与批量改样式，点击卡片跳转原文。"
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "Annotation Outline",
-          "zh-CN": "标注大纲"
-        },
-        "frontends": [
-          "desktop",
-          "browser-desktop",
-          "desktop-window",
-          "mobile",
-          "browser-mobile"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "标注",
-          "高亮",
-          "大纲",
-          "连续标注",
-          "阅读",
-          "批量样式",
-          "highlight",
-          "outline",
-          "annotation",
-          "reading"
-        ],
-        "minAppVersion": "3.2.0",
-        "name": "sy-annotation",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.en.md",
-          "zh-CN": "README.md"
-        },
-        "url": "https://github.com/lisontowind/sy-annotation",
-        "version": "0.4.5"
-      },
-      "packageZipAssetId": 808194219,
-      "packageZipSha256": "15e594c1e94c0f3153f37b365f0bfa5b858af60d2dfa4f35b87d8dacbab92e25",
-      "repoRef": "0.4.5",
-      "size": 443614,
-      "stars": 0,
-      "updated": "2026-11-29T11:48:05Z",
-      "url": "lisontowind/sy-annotation@15e594c"
     },
     {
       "created": "2024-11-18T15:31:28Z",
