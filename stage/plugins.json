@@ -98,55 +98,53 @@
       "url": "XinJZhou/sy-imgcompression@7379530"
     },
     {
-      "created": "2026-11-14T15:22:56Z",
-      "installSize": 323856471,
+      "created": "2026-10-10T01:30:12Z",
+      "installSize": 1250729,
       "openIssues": 0,
       "package": {
-        "author": "Voice Notes contributors",
+        "author": "XinJZhou",
         "backends": [
-          "all"
+          "windows",
+          "darwin",
+          "linux"
         ],
         "description": {
-          "default": "Record your microphone and system audio together. Full transcribes speech and identifies speakers offline. Change speakers on the waveform, hide their lines or loop a passage.",
-          "zh-CN": "Full 可同时录制麦克风和系统声音，在本地转写并识别发言人。点波形切换发言人，右键点姓名隐藏此人的转写，选中一段就能复读。"
+          "default": "Floating notes with Markdown live rendering, image previews, plugin-local saving and optional SiYuan autosync, and a pinnable recent-notes window.",
+          "zh-CN": "快捷键唤起悬浮便签，默认 Markdown 即时渲染，支持图片，可选择默认保存到思源并自动同步，也可保存在插件草稿中，可在独立置顶窗口找回最近速记和本机草稿。"
         },
         "disabledInPublish": true,
         "displayName": {
-          "default": "SiYuan Voice Notes Full",
-          "zh-CN": "思源语音 Full"
+          "default": "Quick Notes",
+          "zh-CN": "悬浮速记"
         },
         "frontends": [
-          "desktop",
-          "mobile",
-          "browser-desktop",
-          "browser-mobile",
-          "desktop-window"
+          "desktop"
         ],
         "icon": "icon.png",
         "keywords": [
-          "audio",
-          "transcript",
-          "语音",
-          "字幕"
+          "quick notes",
+          "速记",
+          "便签",
+          "悬浮",
+          "Markdown"
         ],
-        "minAppVersion": "3.8.9",
-        "name": "siyuan-voice-notes",
+        "minAppVersion": "3.8.6",
+        "name": "siyuan-quick-notes",
         "preview": "preview.png",
         "readme": {
-          "default": "README.md",
-          "zh-CN": "README_zh_CN.md"
+          "default": "README_en_US.md",
+          "zh-CN": "README.md"
         },
-        "settingsWindow": true,
-        "url": "https://github.com/jiangeeeeee/siyuan-voice-notes",
-        "version": "0.9.3"
+        "url": "https://github.com/XinJZhou/siyuan-quick-notes",
+        "version": "0.1.36"
       },
-      "packageZipAssetId": 869951505,
-      "packageZipSha256": "52262953d5733181a7d687a170a6b229c54c9e9f4d80cdb078efd79fbd98a3d2",
-      "repoRef": "v0.9.3",
-      "size": 214339303,
-      "stars": 0,
-      "updated": "2026-12-12T12:00:19Z",
-      "url": "jiangeeeeee/siyuan-voice-notes@5226295"
+      "packageZipAssetId": 869932493,
+      "packageZipSha256": "487395ce2c2262449760feee5cdbcb600ef9515e8d7f884fb616b485e87a6317",
+      "repoRef": "v0.1.36",
+      "size": 539909,
+      "stars": 1,
+      "updated": "2026-12-12T12:00:40Z",
+      "url": "XinJZhou/siyuan-quick-notes@487395c"
     },
     {
       "created": "2026-11-15T09:20:05Z",
@@ -198,6 +196,57 @@
       "stars": 0,
       "updated": "2026-12-12T12:00:19Z",
       "url": "jiangeeeeee/siyuan-voice-notes-lite@7957bfd"
+    },
+    {
+      "created": "2026-11-14T15:22:56Z",
+      "installSize": 323856471,
+      "openIssues": 0,
+      "package": {
+        "author": "Voice Notes contributors",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "Record your microphone and system audio together. Full transcribes speech and identifies speakers offline. Change speakers on the waveform, hide their lines or loop a passage.",
+          "zh-CN": "Full 可同时录制麦克风和系统声音，在本地转写并识别发言人。点波形切换发言人，右键点姓名隐藏此人的转写，选中一段就能复读。"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "SiYuan Voice Notes Full",
+          "zh-CN": "思源语音 Full"
+        },
+        "frontends": [
+          "desktop",
+          "mobile",
+          "browser-desktop",
+          "browser-mobile",
+          "desktop-window"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "audio",
+          "transcript",
+          "语音",
+          "字幕"
+        ],
+        "minAppVersion": "3.8.9",
+        "name": "siyuan-voice-notes",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "zh-CN": "README_zh_CN.md"
+        },
+        "settingsWindow": true,
+        "url": "https://github.com/jiangeeeeee/siyuan-voice-notes",
+        "version": "0.9.3"
+      },
+      "packageZipAssetId": 869951505,
+      "packageZipSha256": "52262953d5733181a7d687a170a6b229c54c9e9f4d80cdb078efd79fbd98a3d2",
+      "repoRef": "v0.9.3",
+      "size": 214339303,
+      "stars": 0,
+      "updated": "2026-12-12T12:00:19Z",
+      "url": "jiangeeeeee/siyuan-voice-notes@5226295"
     },
     {
       "created": "2026-11-06T10:54:51Z",
@@ -6502,55 +6551,6 @@
       "stars": 36,
       "updated": "2026-11-29T09:10:56Z",
       "url": "Achuan-2/siyuan-plugin-blockref-footnote@2e2e722"
-    },
-    {
-      "created": "2026-10-10T01:30:12Z",
-      "installSize": 1250152,
-      "openIssues": 0,
-      "package": {
-        "author": "Lisontowind",
-        "backends": [
-          "windows",
-          "darwin",
-          "linux"
-        ],
-        "description": {
-          "default": "Floating notes with Markdown live rendering, image previews, plugin-local saving and optional SiYuan autosync, and a pinnable recent-notes window.",
-          "zh-CN": "快捷键唤起悬浮便签，默认 Markdown 即时渲染，支持图片，可选择默认保存到思源并自动同步，也可保存在插件草稿中，可在独立置顶窗口找回最近速记和本机草稿。"
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "Quick Notes",
-          "zh-CN": "悬浮速记"
-        },
-        "frontends": [
-          "desktop"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "quick notes",
-          "速记",
-          "便签",
-          "悬浮",
-          "Markdown"
-        ],
-        "minAppVersion": "3.8.6",
-        "name": "siyuan-quick-notes",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README_en_US.md",
-          "zh-CN": "README.md"
-        },
-        "url": "https://github.com/lisontowind/siyuan-quick-notes",
-        "version": "0.1.35"
-      },
-      "packageZipAssetId": 805777181,
-      "packageZipSha256": "38cf9b2b28732eee8c573ea29e286a4673f4e34d20501d229632557a0bdfb82d",
-      "repoRef": "v0.1.35",
-      "size": 539275,
-      "stars": 1,
-      "updated": "2026-11-28T19:43:19Z",
-      "url": "lisontowind/siyuan-quick-notes@38cf9b2"
     },
     {
       "created": "2026-07-24T08:15:05Z",
