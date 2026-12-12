@@ -622,9 +622,9 @@ Xiaozhu1619/siyuan-bitiful-s4-quota
 Xiaozhu1619/siyuan-plugins-foresthomepage
 xingany/siyuan-plugin-privacy-tree
 xingqingwen/siyuan-plugin-zettel
-XinJZhou/sy-annotation
 XinJZhou/siyuan-footnote-jumper
 XinJZhou/siyuan-quick-notes
+XinJZhou/sy-annotation
 XinJZhou/sy-imgcompression
 XinoAssassin/siyuan-plugin-ghostwriter
 xstarling/sy-git-sync-plugin
