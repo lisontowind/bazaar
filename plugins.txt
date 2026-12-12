@@ -337,9 +337,8 @@ liao-zh/siyuan-doc-navbar-light
 liao-zh/siyuan-inbox-transfer
 lililqth/siyuan-plugin-merge-blocks
 LinuaBio/GeogebraE
-lisontowind/siyuan-footnote-jumper
+lisontowind/siyuan-quick-notes
 lisontowind/sy-annotation
-lisontowind/sy-imgcompression
 lisontowind/sy-list-style
 Lizhen0628/siyuan-ai
 Lizhen0628/siyuan-ai-agent
@@ -626,6 +625,8 @@ Xiaozhu1619/siyuan-plugins-foresthomepage
 xingany/siyuan-plugin-privacy-tree
 xingqingwen/siyuan-plugin-zettel
 XinJZhou/siyuan-quick-notes
+XinJZhou/siyuan-footnote-jumper
+XinJZhou/sy-imgcompression
 XinoAssassin/siyuan-plugin-ghostwriter
 xstarling/sy-git-sync-plugin
 xueweizhong/siyuan-plugin-kanban-archiver
