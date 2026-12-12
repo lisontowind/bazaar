@@ -337,7 +337,6 @@ liao-zh/siyuan-doc-navbar-light
 liao-zh/siyuan-inbox-transfer
 lililqth/siyuan-plugin-merge-blocks
 LinuaBio/GeogebraE
-lisontowind/siyuan-quick-notes
 lisontowind/sy-annotation
 lisontowind/sy-list-style
 Lizhen0628/siyuan-ai
